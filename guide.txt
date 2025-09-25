@@ -1,0 +1,22 @@
+Blog System with Categories and Comments
+Concepts to Learn:
+•	MongoDB relationships (nested documents, references)
+•	Pagination in APIs
+•	Express middleware for error handling and validation
+Overview: Build a blog system where users can write, edit, and delete posts. Posts should be categorized and support comments from other users.
+Steps:
+1.	Frontend:
+o	Build a blog page to display posts, with categories and a comment section.
+o	Allow users to add comments and view posts by category.
+2.	Backend (Express & Mongoose):
+o	Create Mongoose models for Post, Category, and Comment.
+o	Define relationships between Posts and Comments (posts have many comments) and between Posts and Categories (each post belongs to one category).
+o	Implement Express routes for CRUD operations on posts, categories, and comments.
+o	Add validation (e.g., post title must not be empty, comments must have content).
+o	Implement pagination to limit the number of posts shown per page.
+3.	Integration:
+o	Create API calls for listing posts, adding comments, and filtering posts by category.
+Key Learning:
+•	MongoDB relationships and schema design
+•	Pagination for efficient data retrieval
+•	Error handling with Express middleware
