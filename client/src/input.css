@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* .nav a:active {
+  color: aqua;
+  background-color: bisque;
+} */
+
+/* Standard loader styles */
+.loader {
+  border: 8px solid #f3f3f3; /* Light gray background */
+  border-top: 8px solid #3498db; /* Blue color for the spinning part */
+  border-radius: 50%; /* Make it a circle */
+  width: 50px; /* Size of the loader */
+  height: 50px; /* Size of the loader */
+  animation: spin 2s linear infinite; /* Spin animation */
+  margin: auto; /* Center it */
+  position: absolute; /* Position it in the center of the screen */
+  top: 50%; /* 50% from the top */
+  left: 50%; /* 50% from the left */
+  transform: translate(-50%, -50%); /* Perfect centering */
+}
+
+/* Spin animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
